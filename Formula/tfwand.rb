@@ -5,20 +5,20 @@
 class Tfwand < Formula
   desc "tfwand — OpenTofu/Terraform utility toolkit"
   homepage "https://github.com/abyss/tfwand"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/abyss/tfwand/releases/download/v0.4.0/tfwand_Darwin_x86_64.tar.gz"
-      sha256 "7120b4d5b32d48c6f627a442e811a814a942b2deda6126f91a60f54317772ef5"
+      url "https://github.com/abyss/tfwand/releases/download/v0.5.0/tfwand_Darwin_x86_64.tar.gz"
+      sha256 "557c7458313e312083726a36aeaf762feda62b13204eb7da09600c8c435dc139"
 
       define_method(:install) do
         bin.install "wand"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/abyss/tfwand/releases/download/v0.4.0/tfwand_Darwin_arm64.tar.gz"
-      sha256 "5609b7cdf5d44d911c88d2f7cc1270e7162445c530e41e35e9c6b7ac9156c635"
+      url "https://github.com/abyss/tfwand/releases/download/v0.5.0/tfwand_Darwin_arm64.tar.gz"
+      sha256 "cc21e447b3b31411e1b2d8bc04b0858969bb609c6c8ad73a86855826b070c323"
 
       define_method(:install) do
         bin.install "wand"
@@ -28,15 +28,15 @@ class Tfwand < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/abyss/tfwand/releases/download/v0.4.0/tfwand_Linux_x86_64.tar.gz"
-      sha256 "0dd223011b11373a84bac9909eae42dac7b3cfa4f270a8bec4fc9b766a443194"
+      url "https://github.com/abyss/tfwand/releases/download/v0.5.0/tfwand_Linux_x86_64.tar.gz"
+      sha256 "7064a8c9b76fcc3073ae6a683ccef504320d5487d99a89909818c6cd9678787d"
       define_method(:install) do
         bin.install "wand"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/abyss/tfwand/releases/download/v0.4.0/tfwand_Linux_arm64.tar.gz"
-      sha256 "d0935669798b1dd48c78f6ccbaaae7bb94efa0cea1c1703d6bf7f628b766f653"
+      url "https://github.com/abyss/tfwand/releases/download/v0.5.0/tfwand_Linux_arm64.tar.gz"
+      sha256 "4a0884bbfcd9abcdf3be6925ea505c5f696fee30819224fd9ce1f91485f94f81"
       define_method(:install) do
         bin.install "wand"
       end
